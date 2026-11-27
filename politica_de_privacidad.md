@@ -1,6 +1,7 @@
 # Política de privacidad — RTD (The Real Tower Defense)
 
 **Responsable:** 3DYOJU Games — contacto: 3dyojugames@gmail.com
+
 **Última actualización:** 27 de noviembre de 2026
 
 ## 1. Qué datos se usan
