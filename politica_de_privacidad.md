@@ -6,36 +6,46 @@
 
 ## 1. Qué datos se usan
 
-RTD (The Real Tower Defense) **no recoge datos personales**. En concreto:
+RTD (The Real Tower Defense) **no pide cuenta para jugar**. En concreto:
 
-- **No pide cuenta**, ni nombre, ni correo, ni contraseña.
+- **No pide ni guarda** nombre, correo, contraseña ni datos de pago.
 - **No usa ubicación, contactos, fotos, micrófono ni cámara.**
-- **No envía datos del jugador.** El juego solo descarga, al abrir el menú principal o el buzón, un archivo público con novedades (el buzón) desde GitHub. Esa descarga no contiene datos tuyos, pero GitHub puede registrar la dirección IP del móvil, como cualquier página web. Las estadísticas de uso están apagadas.
 - **No muestra anuncios** y no usa servicios de seguimiento publicitario.
+- **Descarga de novedades (buzón):** el juego descarga un archivo público con novedades desde GitHub. Esa descarga no contiene datos tuyos, pero GitHub puede registrar la dirección IP del móvil, como cualquier página web.
+- **Estadísticas de uso:** están apagadas. El juego no envía datos de partidas a ningún servidor.
 
-## 2. Qué se guarda en el móvil
+## 2. Clasificación de Google Play Games (opcional)
+
+El juego tiene una clasificación de puntuaciones que usa **Google Play Games**. Solo se usa si **inicias sesión** en Play Games, y **no es necesario para jugar**.
+
+Si inicias sesión:
+- Google comparte con el juego un **identificador de jugador** de Play Games y tu **nombre visible** y tu foto de perfil, según lo que tengas en tu cuenta de Google.
+- El juego envía a la clasificación la **puntuación total** de tus partidas (suma de las oleadas superadas en cada mapa). No envía nada más.
+- Esa puntuación y tu nombre visible **se muestran a otros jugadores** en la clasificación.
+
+Puedes no iniciar sesión, o cerrar la sesión de Play Games desde la propia aplicación de Play Games. Los datos que trata Google se rigen también por su política de privacidad: https://policies.google.com/privacy
+
+## 3. Qué se guarda en el móvil
 
 El juego guarda en el propio dispositivo tu progreso (estrellas, torres, mejoras, ajustes y partidas). Ese archivo:
 
-- se queda solo en tu móvil,
-- no sale de él,
+- se queda en tu móvil,
+- no sale de él (salvo la puntuación de la clasificación, si inicias sesión),
 - se borra si desinstalas el juego o usas la opción "Borrar todo" de Ajustes.
 
-Si quieres borrar todo, desinstala la aplicación o pulsa "Borrar todo" en Ajustes.
+## 4. Permisos
 
-## 3. Permisos
-
-- **Internet:** lo usa el buzón de novedades para descargar el archivo de mensajes. No se envía ningún dato tuyo.
+- **Internet:** para el buzón de novedades y para la clasificación de Play Games (solo si inicias sesión).
 - **Vibración:** para que el móvil vibre al perder vidas. Puedes apagarla en Ajustes.
 
-## 4. Menores
+## 5. Menores
 
-El juego no está pensado para recoger datos de menores, y no recoge datos de nadie.
+El juego no está pensado para menores de 13 años y no recoge datos de nadie que no inicie sesión voluntariamente en Play Games.
 
-## 5. Cambios
+## 6. Cambios
 
-Si cambia algo de lo anterior (por ejemplo, si se añaden estadísticas o cuentas), esta política se actualizará antes de publicar esa versión.
+Si cambia algo de lo anterior (por ejemplo, si se añaden compras o anuncios), esta política se actualizará antes de publicar esa versión.
 
-## 6. Contacto
+## 7. Contacto
 
 Para cualquier duda sobre esta política: 3dyojugames@gmail.com.
