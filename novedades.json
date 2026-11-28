@@ -1,5 +1,11 @@
 [
   {
+    "id": "version-1-7",
+    "date": "2026-11-28",
+    "title": "Novedades de la versión 1.7",
+    "text": "La versión 1.7 está llegando:\n- Tableros de partida rediseñados: cada bioma tiene su suelo y sus obstáculos.\n- Menú de mapas renovado, con tu progreso y el siguiente mapa.\n- Botón nuevo en Mapas para iniciar sesión con Google y ver la clasificación.\n- Arreglados textos que se salían de sus recuadros.\n\nActualiza desde Google Play cuando te aparezca."
+  },
+  {
     "id": "version-1-6",
     "date": "2026-11-28",
     "title": "Novedades de la versión 1.6",
