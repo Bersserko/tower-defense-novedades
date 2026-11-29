@@ -1,14 +1,8 @@
 [
   {
-    "id": "version-1-7",
-    "date": "2026-11-28",
-    "title": "Novedades de la versión 1.7",
-    "text": "La versión 1.7 está llegando:\n- Tableros de partida rediseñados: cada bioma tiene su suelo y sus obstáculos.\n- Menú de mapas renovado, con tu progreso y el siguiente mapa.\n- Botón nuevo en Mapas para iniciar sesión con Google y ver la clasificación.\n- Arreglados textos que se salían de sus recuadros.\n\nActualiza desde Google Play cuando te aparezca."
-  },
-  {
-    "id": "version-1-6",
-    "date": "2026-11-28",
-    "title": "Novedades de la versión 1.6",
-    "text": "- Ya puedes jugar en inglés (Ajustes > Idioma).\n- Clasificación con Google Play Games (opcional).\n- Tienda nueva, de momento sin compras.\n- El árbol pide ahora oro, Chispas y Fragmentos.\n- Nombres bajo el oro y los materiales.\n\nActualiza desde Google Play para tenerlo todo."
+    "id": "bienvenida-1",
+    "date": "2026-11-29",
+    "title": "¡Bienvenido a RTD!",
+    "text": "Gracias por probar The Real Tower Defense, de 3Dyoju games.\n\nEl juego está en pruebas: si ves algo raro, o algo te gusta o no, escríbenos a 3dyojugames@gmail.com\n\nAquí llegarán las novedades: cambios, eventos y avisos.\n\n¡Que no pase ni uno!"
   }
 ]
