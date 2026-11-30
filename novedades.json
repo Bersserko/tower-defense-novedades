@@ -1,20 +1,26 @@
 [
-  {
-    "id": "version-0-7",
-    "date": "2026-11-30",
-    "title": "Versión 0.7: cara nueva",
-    "text": "Torres y enemigos tienen un diseño nuevo, con efectos nuevos, y el juego va bastante más fluido. La torre de Esporas ya enseña sus charcos venenosos, hemos arreglado fallos del Láser, el Arco y los mapas de dos entradas, y la Élite ahora sirve en la Mina de oro y el Faro. Actualiza desde Google Play y cuéntanos qué tal se ve en tu móvil."
-  },
-  {
-    "id": "version-0-6-9",
-    "date": "2026-11-29",
-    "title": "Novedades de la versión 0.6.9",
-    "text": "Gracias por vuestros comentarios. Esto es lo que cambia:\n\n• A x2 y x3 las torres ya no pierden disparos.\n• Los avisos de partida son más pequeños y discretos.\n• En Mapas puedes deslizar desde cualquier sitio.\n• Toca Chispas, Fragmentos o Esencias para saber qué son.\n• «Texto grande» llega a más textos.\n• Arreglados el botón de la tienda tapado y los disparos que se oían al salir.\n\nActualiza el juego desde Google Play para verlo."
-  },
-  {
-    "id": "bienvenida-1",
-    "date": "2026-11-29",
-    "title": "¡Bienvenido a RTD!",
-    "text": "Gracias por probar The Real Tower Defense, de 3Dyoju games.\n\nEl juego está en pruebas: si ves algo raro, o algo te gusta o no, escríbenos a 3dyojugames@gmail.com\n\nAquí llegarán las novedades: cambios, eventos y avisos.\n\n¡Que no pase ni uno!"
-  }
+    {
+        "id":  "version-0-7-2",
+        "date":  "2026-11-30",
+        "title":  "Versión 0.7.2: encargos y avisos",
+        "text":  "Novedades de la versión 0.7.2:\n\n• Encargos: dan 1, 2 o 3 cristales según la dificultad, y 5 extra si cobras los tres del día.\n• Al abrir por primera vez un apartado nuevo (Encargos, Guías, Módulos, Desafío del día, Expediciones) sale un aviso con un tutorial corto.\n• El botón del buzón se mueve cuando llega un mensaje nuevo.\n\nYa está en la prueba interna de Google Play para los probadores."
+    },
+    {
+        "id":  "version-0-7",
+        "date":  "2026-11-30",
+        "title":  "Versión 0.7: cara nueva",
+        "text":  "Torres y enemigos tienen un diseño nuevo, con efectos nuevos, y el juego va bastante más fluido. La torre de Esporas ya enseña sus charcos venenosos, hemos arreglado fallos del Láser, el Arco y los mapas de dos entradas, y la Élite ahora sirve en la Mina de oro y el Faro. Actualiza desde Google Play y cuéntanos qué tal se ve en tu móvil."
+    },
+    {
+        "id":  "version-0-6-9",
+        "date":  "2026-11-29",
+        "title":  "Novedades de la versión 0.6.9",
+        "text":  "Gracias por vuestros comentarios. Esto es lo que cambia:\n\n• A x2 y x3 las torres ya no pierden disparos.\n• Los avisos de partida son más pequeños y discretos.\n• En Mapas puedes deslizar desde cualquier sitio.\n• Toca Chispas, Fragmentos o Esencias para saber qué son.\n• «Texto grande» llega a más textos.\n• Arreglados el botón de la tienda tapado y los disparos que se oían al salir.\n\nActualiza el juego desde Google Play para verlo."
+    },
+    {
+        "id":  "bienvenida-1",
+        "date":  "2026-11-29",
+        "title":  "¡Bienvenido a RTD!",
+        "text":  "Gracias por probar The Real Tower Defense, de 3Dyoju games.\n\nEl juego está en pruebas: si ves algo raro, o algo te gusta o no, escríbenos a 3dyojugames@gmail.com\n\nAquí llegarán las novedades: cambios, eventos y avisos.\n\n¡Que no pase ni uno!"
+    }
 ]
