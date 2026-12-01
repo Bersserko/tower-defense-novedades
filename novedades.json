@@ -10,5 +10,11 @@
     "date": "2026-12-01",
     "title": "Versión 0.8.0: mapas nuevos",
     "text": "Hemos rehecho los mapas de los biomas 2 al 8 y los especiales, con caminos y plataformas nuevos y algunos portales.\n\nLas guías ya están disponibles desde el principio.\n\nTus estrellas y logros se mantienen.\n\nDinos si algún mapa te parece muy difícil o muy fácil."
+  },
+  {
+    "id": "novedades-v0.8.1",
+    "date": "2026-12-01",
+    "title": "Versión 0.8.1",
+    "text": "En los mapas con portales ya no hay camino entre la entrada y la salida: ahora puedes construir ahí.\n\nEl menú de construir enseña cada torre con el aspecto que le has puesto."
   }
 ]
