@@ -16,5 +16,11 @@
     "date": "2026-12-01",
     "title": "Versión 0.8.1",
     "text": "En los mapas con portales ya no hay camino entre la entrada y la salida: ahora puedes construir ahí.\n\nEl menú de construir enseña cada torre con el aspecto que le has puesto."
+  },
+  {
+    "id": "novedades-v0.8.2",
+    "date": "2026-12-01",
+    "title": "Versión 0.8.2",
+    "text": "La XP de las torres sube ahora más despacio a partir del nivel 20, así que llegar al máximo cuesta más.\n\nEspora: «Veneno fuerte» sustituye a «Charco grande», y los enemigos envenenados enseñan una gotita.\n\nMódulos: el aspecto dorado pide confirmar antes de comprarse.\n\nEn el árbol de habilidades, las torres que desbloqueas se ven igual que las demás."
   }
 ]
