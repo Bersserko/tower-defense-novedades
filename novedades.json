@@ -22,5 +22,11 @@
     "date": "2026-12-01",
     "title": "Versión 0.8.2",
     "text": "La XP de las torres sube ahora más despacio a partir del nivel 20, así que llegar al máximo cuesta más.\n\nEspora: «Veneno fuerte» sustituye a «Charco grande», y los enemigos envenenados enseñan una gotita.\n\nMódulos: el aspecto dorado pide confirmar antes de comprarse.\n\nEn el árbol de habilidades, las torres que desbloqueas se ven igual que las demás."
+  },
+  {
+    "id": "version-0-8-5",
+    "date": "2026-12-03",
+    "title": "Versión 0.8.5: expediciones renovadas y pruebas de torre nuevas",
+    "text": "Novedades\n- Expediciones: más cristales (entre 1 y 15), hasta 3 anuncios por expedición (cada uno quita 1 hora) y botón de anuncio siempre visible. La torre que mandas fuera no se puede usar en los mapas, el botín depende de la torre y del mapa, y con 3 estrellas en el mapa de destino ganas 3 cristales más. Está explicado en la guía de Expediciones.\n- Pruebas de torre: cada una tiene su propio mapa pequeño, sin misiones ni estrellas de otros mapas. Las del Faro, el Hielo y la Gravedad son puzles: hay torres ya puestas que no se pueden tocar y tú colocas tu torre para que funcionen.\n- Nuevo logro «Maestro de pruebas»: supera las 12 pruebas y recibe 30 cristales.\n- La Mina de oro desaparece del juego.\n\nArreglos\n- El Desafío del día solo da cristales en las 2 primeras partidas del día.\n- El reloj del móvil ya no sirve para adelantar expediciones ni premios.\n- El oro fuera de línea y la partida guardada en la nube ya no se cobran dos veces.\n- Abrir un tutorial con la Básica de expedición ya no cierra el juego.\n- Enemigos que saltan respetan los portales y el +oro que sale al matar coincide con lo que ganas.\n- Textos de poderes y pruebas traducidos al inglés.\n\nGracias por probar el juego."
   }
 ]
