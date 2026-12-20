@@ -40,5 +40,11 @@
     "date": "2026-12-06",
     "title": "Versión 0.9.0: ¡RTD estrena aspecto!",
     "text": "RTD tiene un aspecto completamente nuevo.\n\nHemos rediseñado todo el juego: los menús, el globo del Inicio, las torres, los enemigos y los mapas. Todo tiene ahora un estilo propio, con formas geométricas, colores que brillan y mucho más claro de leer en el móvil.\n\nAdemás:\n- Cinco jefes nuevos: Forjador, Dínamo, Prisma, Expoliador y los Gemelos. Cada uno te obliga a jugar de otra manera.\n- Las fichas de los mapas enseñan marcas nuevas: riesgos completados, ficha completa y haber pasado la oleada 100.\n- Menos Cristales gratis, y el árbol de habilidades pide más Chispas y Fragmentos según subes.\n\nTu progreso se conserva. Dinos qué te parece el nuevo aspecto en 3dyojugames@gmail.com"
+  },
+  {
+    "id": "novedades-v0.9.6",
+    "date": "2026-12-20",
+    "title": "Versión 0.9.6",
+    "text": "Novedades\n- El idioma se elige en un desplegable con la bandera de cada país.\n- Mantén pulsado «Actualizar» para subir un nivel a todas las torres iguales (te enseña el oro que cuesta).\n\nArreglos\n- Varios Faros con Foco se reparten las torres en vez de mejorar todos la misma.\n- Expediciones: ahora son 3 anuncios al día.\n- El Campo de pruebas es solo para probar: no tiene estrellas ni riesgos y no cuenta en ningún total.\n- Texto del logro «Maestro de pruebas» corregido.\n\n¡Gracias por probar el juego!"
   }
 ]
