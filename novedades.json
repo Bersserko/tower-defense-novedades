@@ -46,5 +46,11 @@
     "date": "2026-12-20",
     "title": "Versión 0.9.6",
     "text": "Novedades\n- El idioma se elige en un desplegable con la bandera de cada país.\n- Mantén pulsado «Actualizar» para subir un nivel a todas las torres iguales (te enseña el oro que cuesta).\n\nArreglos\n- Varios Faros con Foco se reparten las torres en vez de mejorar todos la misma.\n- Expediciones: ahora son 3 anuncios al día.\n- El Campo de pruebas es solo para probar: no tiene estrellas ni riesgos y no cuenta en ningún total.\n- Texto del logro «Maestro de pruebas» corregido.\n\n¡Gracias por probar el juego!"
+  },
+  {
+    "id": "novedades-v0.9.7",
+    "date": "2026-12-22",
+    "title": "Versión 0.9.7: mucho más fluido",
+    "text": "Inicio, Mapas, el Árbol y las partidas con muchos enemigos van más ligeros. Si tu móvil va justo, prueba «Efectos reducidos» en Ajustes > Pantalla: ahora se nota de verdad.\n\n¿Nos ayudas? Enciende «Mostrar fps» en Ajustes > Pantalla y cuéntanos tu modelo de móvil y cuántos FPS te salen en una oleada grande. ¡Gracias!"
   }
 ]
