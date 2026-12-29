@@ -52,5 +52,31 @@
     "date": "2026-12-22",
     "title": "Versión 0.9.7: mucho más fluido",
     "text": "Inicio, Mapas, el Árbol y las partidas con muchos enemigos van más ligeros. Si tu móvil va justo, prueba «Efectos reducidos» en Ajustes > Pantalla: ahora se nota de verdad.\n\n¿Nos ayudas? Enciende «Mostrar fps» en Ajustes > Pantalla y cuéntanos tu modelo de móvil y cuántos FPS te salen en una oleada grande. ¡Gracias!"
+  },
+  {
+    "id": "version-0-9-8",
+    "date": "2026-12-29",
+    "title": "Versión 0.9.8: sigue tu partida y ve más fluido",
+    "text": "· Si el móvil cierra el juego a medias en un mapa infinito, podrás continuar la partida al volver.\n· Carrera contra tu récord: compárate con tu mejor partida, oleada a oleada.\n· Gráfica con el daño de cada torre, al final y en la pausa.\n· Mecánico: al derrotar al Arquitecto, podrás preparar las torres de cada mapa antes de jugar.\n· El menú de construir, el panel de torre, las misiones y casi todos los menús van mucho más ligeros.\n· Mejoras en Básica, Arco, Mortero y Faro, y muchos arreglos.\n\n¿Nos ayudas? Abre el menú de construir y las misiones en plena oleada y cuéntanos si notas bajones y qué móvil tienes. ¡Gracias!",
+    "en": {
+      "title": "Version 0.9.8: resume your game, and smoother play",
+      "text": "· If your phone closes the game halfway through an endless map, you can continue when you come back.\n· Race against your record: compare yourself with your best game, wave by wave.\n· Chart with the damage of each tower, at the end and in the pause menu.\n· Mechanic: once you defeat the Architect, you can prepare your towers for each map before playing.\n· The build menu, tower panel, missions and almost every menu are much lighter.\n· Improvements to Basic, Arc, Mortar and Lighthouse, and many fixes.\n\nCan you help us? Open the build menu and the missions in the middle of a wave and tell us if you notice drops and which phone you have. Thank you!"
+    },
+    "de": {
+      "title": "Version 0.9.8: Partie fortsetzen und flüssiger spielen",
+      "text": "· Wenn dein Handy das Spiel mitten auf einer endlosen Karte schließt, kannst du danach weiterspielen.\n· Rennen gegen deinen Rekord: vergleiche dich Welle für Welle mit deiner besten Partie.\n· Diagramm mit dem Schaden jedes Turms, am Ende und in der Pause.\n· Mechaniker: Hast du den Architekten besiegt, kannst du deine Türme vor dem Spiel für jede Karte vorbereiten.\n· Baumenü, Turmfenster, Missionen und fast alle Menüs laufen viel flüssiger.\n· Verbesserungen bei Basis, Bogen, Mörser und Leuchtturm und viele Fehlerbehebungen.\n\nHilfst du uns? Öffne mitten in einer Welle das Baumenü und die Missionen und sag uns, ob es ruckelt und welches Handy du hast. Danke!"
+    },
+    "fr": {
+      "title": "Version 0.9.8 : reprends ta partie, en plus fluide",
+      "text": "· Si ton téléphone ferme le jeu en pleine partie sur une carte infinie, tu pourras la continuer en revenant.\n· Course contre ton record : compare-toi à ta meilleure partie, vague après vague.\n· Graphique des dégâts de chaque tour, à la fin et en pause.\n· Mécano : une fois l'Architecte battu, tu peux préparer tes tours pour chaque carte avant de jouer.\n· Le menu de construction, le panneau de tour, les missions et presque tous les menus sont bien plus légers.\n· Améliorations de la Basique, de l'Arc, du Mortier et du Phare, et beaucoup de corrections.\n\nTu nous aides ? Ouvre le menu de construction et les missions en pleine vague et dis-nous si ça ralentit et quel téléphone tu as. Merci !"
+    },
+    "it": {
+      "title": "Versione 0.9.8: riprendi la partita, e tutto più fluido",
+      "text": "· Se il telefono chiude il gioco a metà di una mappa infinita, potrai continuare la partita al ritorno.\n· Gara contro il tuo record: confrontati con la tua partita migliore, ondata per ondata.\n· Grafico con i danni di ogni torre, alla fine e in pausa.\n· Meccanico: sconfitto l'Architetto, potrai preparare le torri di ogni mappa prima di giocare.\n· Il menu di costruzione, il pannello della torre, le missioni e quasi tutti i menu sono molto più leggeri.\n· Miglioramenti a Base, Arco, Mortaio e Faro, e tante correzioni.\n\nCi aiuti? Apri il menu di costruzione e le missioni in piena ondata e dicci se noti rallentamenti e che telefono hai. Grazie!"
+    },
+    "pt": {
+      "title": "Versão 0.9.8: continua a partida, e tudo mais fluido",
+      "text": "· Se o telemóvel fechar o jogo a meio de um mapa infinito, poderás continuar a partida ao voltar.\n· Corrida contra o teu recorde: compara-te com a tua melhor partida, onda a onda.\n· Gráfico com o dano de cada torre, no fim e na pausa.\n· Mecânico: ao derrotar o Arquiteto, poderás preparar as torres de cada mapa antes de jogar.\n· O menu de construção, o painel da torre, as missões e quase todos os menus estão muito mais leves.\n· Melhorias na Básica, no Arco, no Morteiro e no Farol, e muitas correções.\n\nAjudas-nos? Abre o menu de construção e as missões em plena onda e conta-nos se notas quebras e que telemóvel tens. Obrigado!"
+    }
   }
 ]
